@@ -272,8 +272,12 @@ nav ul a:hover {
   text-align: center;
 }
 
-#contact a {
-  margin: 0 8px;
+.contact-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 40px;
 }
 
 footer {
