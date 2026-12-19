@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan — Photography</title>
+    <meta name="description" content="Alex Morgan is an editorial photographer based in Europe, creating honest portraits and visual stories for magazines and thoughtful brands.">
+<meta name="theme-color" content="#F4F0E8">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alex Morgan — Photography">
+<meta property="og:description" content="Editorial photography, captured with light and intention.">
+<meta property="og:image" content="https://images.pexels.com/photos/8574726/pexels-photo-8574726.jpeg?auto=compress&cs=tinysrgb&w=1200">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alex Morgan — Photography">
+<meta name="twitter:description" content="Editorial photography, captured with light and intention.">
+<meta name="twitter:image" content="https://images.pexels.com/photos/8574726/pexels-photo-8574726.jpeg?auto=compress&cs=tinysrgb&w=1200">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2324231F'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23F4F0E8' font-family='Georgia, serif'%3EA%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo">Alex Morgan</a>
+            <ul>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-photo">
+                <img class="hero-image" fetchpriority="high"
+    src="images/hero.jpg"
+    alt="Editorial portrait by Alex Morgan">
+            </div>
+
+            <div class="hero-intro">
+                <h1>Alex Morgan</h1>
+                <p>Editorial photography, captured with light and intention.</p>
+                <span class="scroll-hint">Scroll</span>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section reveal">
+            <h2>Selected Work</h2>
+            <p>A selection of recent editorial stories and portraits.</p>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="portraits">Portraits</button>
+                <button class="filter-btn" data-filter="editorial">Editorial</button>
+                <button class="filter-btn" data-filter="studio">Studio</button>
+            </div>
+
+            <div class="gallery">
+                <img class="photo" loading="lazy" data-category="portraits" onerror="this.remove()"
+                    src="images/gallery-1.jpg"
+                    alt="Editorial portrait in soft natural light">
+                <img class="photo" loading="lazy" data-category="editorial" onerror="this.remove()"
+                    src="images/gallery-2.jpg"
+                    alt="Portrait with sunlight across the face">
+                <img class="photo" loading="lazy" data-category="editorial" onerror="this.remove()"
+                    src="images/gallery-3.jpg"
+                    alt="Portrait with leaf shadows and golden light">
+                <img class="photo" loading="lazy" data-category="studio" onerror="this.remove()"
+                    src="images/gallery-4.jpg"
+                    alt="Fashion editorial portrait in studio">
+                <img class="photo" loading="lazy" data-category="portraits" onerror="this.remove()"
+                    src="images/gallery-5.jpg"
+                    alt="Editorial portrait in an urban setting">
+                <img class="photo" loading="lazy" data-category="studio" onerror="this.remove()"
+                    src="images/gallery-6.jpg"
+                    alt="Studio portrait against a dark background">
+                <img class="photo" loading="lazy" data-category="portraits" onerror="this.remove()"
+                    src="images/gallery-7.jpg"
+                    alt="Your photo">
+                <img class="photo" loading="lazy" data-category="editorial" onerror="this.remove()"
+                    src="images/gallery-8.jpg"
+                    alt="Your photo">
+                <img class="photo" loading="lazy" data-category="studio" onerror="this.remove()"
+                    src="images/gallery-9.jpg"
+                    alt="Your photo">
+                <img class="photo" loading="lazy" data-category="portraits" onerror="this.remove()"
+                    src="images/gallery-10.jpg"
+                    alt="Your photo">
+                <img class="photo" loading="lazy" data-category="editorial" onerror="this.remove()"
+                    src="images/gallery-11.jpg"
+                    alt="Your photo">
+                <img class="photo" loading="lazy" data-category="studio" onerror="this.remove()"
+                    src="images/gallery-12.jpg"
+                    alt="Your photo">
+            </div>
+        </section>
+
+        <section id="about" class="section reveal">
+            <h2>About</h2>
+            <div class="about-grid">
+                <img class="about-image"
+                    src="images/about.jpg"
+                    alt="Alex Morgan holding a camera">
+                <div class="about-text">
+                    <p>
+                        I'm Alex Morgan, an editorial photographer drawn to honest
+                        moments, natural light and quiet details.
+                    </p>
+                    <p>
+                        Based in Europe and available for assignments worldwide.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="services" class="section reveal">
+            <h2>Services</h2>
+
+            <div class="services">
+                <article class="service">
+                    <h3>Editorial</h3>
+                    <p>Stories and features for magazines and publications.</p>
+                    <p class="price">From €450</p>
+                </article>
+
+                <article class="service">
+                    <h3>Portraits</h3>
+                    <p>Natural, expressive portraits for artists and professionals.</p>
+                    <p class="price">From €250</p>
+                </article>
+
+                <article class="service">
+                    <h3>Brands</h3>
+                    <p>Campaigns and visual content for thoughtful brands.</p>
+                    <p class="price">From €750</p>
+                </article>
+            </div>
+        </section>
+        <section id="faq" class="section reveal">
+            <h2>Questions</h2>
+            <p>Everything you need to know before booking.</p>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    How do I book a session?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Send an email with your idea, preferred date and location. I reply within two working days with
+                        availability and next steps.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Do you travel for assignments?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. I am based in Europe and available for editorial and brand assignments worldwide. Travel
+                        costs are quoted upfront.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    When will I receive my photos?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Portraits are delivered within one week. Editorial stories and campaigns within two to three
+                        weeks, depending on scope.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Can I use the images commercially?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Commercial usage is included in brand packages. For other sessions, licensing can be added
+                        depending on where the images will appear.</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="section reveal">
+    <h2>Let's Work Together</h2>
+    <p>Have a story in mind? I would love to hear about it.</p>
+
+    <div class="contact-actions">
+        <a href="mailto:hello@example.com" class="btn">hello@example.com</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener" class="btn">Instagram</a>
+    </div>
+</section>
+    </main>
+
+    <footer>
+        <p>© 2026 Alex Morgan. All rights reserved.</p>
+        <p>LUMEN template by ALVOR</p>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+        <img class="lightbox-image" id="lightboxImage" alt="">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
